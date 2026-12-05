@@ -1,159 +1,60 @@
-<p align="center">
-  <img src="./terminal.svg" alt="Terminal: Manthan Mittal, AI/ML Engineer" width="100%">
-</p>
+<h1><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/signal-portrait.svg">
+  <img src="./assets/signal-portrait.svg" width="100%" alt="Manthan Mittal · AI/ML engineer">
+</picture></h1>
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=7EE787&center=true&vCenter=true&width=680&lines=Building+recommenders+that+explain+themselves;Shipping+multi-agent+LLM+copilots+in+Rust;Catching+anomalies+in+real+sensor+streams;ML+that+survives+contact+with+real+users" alt="Typing SVG"></a>
-</p>
+I’m Manthan, an AI/ML engineer based in Ahmedabad, India. I build tools that listen to conversations, recommend what to explore next, and explain how a model reached a prediction. I also work with industrial sensor data to spot early changes in equipment efficiency.
 
-<p align="center">
-  <a href="https://manthanmittal.in"><img src="https://img.shields.io/badge/Portfolio-1f2328?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/manthanmittal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:manthanmittal93@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <img src="https://komarev.com/ghpvc/?username=manthan291999&style=for-the-badge&color=2ea043&label=PROFILE+VIEWS">
-</p>
+I hold an MSc in Artificial Intelligence from the University of Essex.
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+[Portfolio](https://manthanmittal.in) · [LinkedIn](https://www.linkedin.com/in/manthanmittal) · [Email me](mailto:manthanmittal93@gmail.com)
 
-## 🧠 About me
+## Selected work
 
-<p align="center">
-  <img src="./assets/neural-net.svg" alt="Animated neural network: real-world data in, recommendations, anomaly detection and explanations out" width="100%">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/roxi-audio.svg">
+  <img src="./assets/roxi-audio.svg" width="84" align="right" alt="">
+</picture>
 
-> **I care about ML that survives contact with real users and real data.**
+### [Roxi](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot)
 
-Most of my time goes to **recommendation systems**, **agentic LLM workflows**, and the unglamorous
-data engineering underneath both.
+A macOS meeting copilot that transcribes both sides of a call and picks out action items as people speak. After the call, you can ask questions across transcripts and documents.
 
-```python
-class Manthan:
-    role      = "AI/ML Engineer"
-    based_in  = "Ahmedabad, India 🇮🇳"
-    education = "MSc Artificial Intelligence · University of Essex 🎓"
-    focus     = ["Recommender systems", "RAG & multi-agent LLMs", "MLOps"]
-    currently = "Shipping anomaly detection on live industrial sensor streams"
-    learning  = ["Graph ML at scale", "Low-latency inference"]
+<sub>Rust · Tauri · LangGraph · Qdrant</sub>
 
-    def philosophy(self):
-        return "If it only works in the notebook, it doesn't work."
-```
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/recengine-graph.svg">
+  <img src="./assets/recengine-graph.svg" width="84" align="right" alt="">
+</picture>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+### [Recengine](https://github.com/manthan-works/Recengine)
 
-## 🚀 Featured work
+My design for recommending items when interactions are sparse. It combines collaborative filtering with graph models and uses an LLM to explain the ranking.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://github.com/manthan291999/Roxi-a-real-time-AI-meeting-copilot">Roxi</a> — real-time AI meeting copilot</h3>
-      <p>Desktop copilot that listens to <b>both sides</b> of any Zoom / Meet / Teams call and surfaces explanations, action items, risks and suggested replies <i>while the meeting is still happening</i>.</p>
-      <ul>
-        <li>Rust-native <b>multi-agent pipeline</b> with a chit-chat gate and complexity routing to keep LLM cost down</li>
-        <li>Streaming STT (AssemblyAI v3, Speechmatics fallback) + speaker diarization via voice embeddings</li>
-        <li><b>Ask Roxi</b>: LangGraph adaptive RAG over meeting history (BM25 / FTS5), documents (Qdrant) and the web</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
-      <img src="https://img.shields.io/badge/Tauri_v2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square">
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/manthan291999/Recengine">Hybrid recommendation engine</a></h3>
-      <p>Collaborative filtering + deep learning + <b>graph neural networks</b>, with an LLM layer that explains <i>why</i> something was recommended.</p>
-      <ul>
-        <li>Designed for <b>cold-start</b> users and items and sparse interaction data</li>
-        <li>Multiple candidate generators blended by a single hybrid ranker</li>
-        <li>Natural-language explanations grounded in the signals that drove each score</li>
-      </ul>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-      <img src="https://img.shields.io/badge/GNN-8957e5?style=flat-square">
-      <img src="https://img.shields.io/badge/LLM_explanations-1f6feb?style=flat-square">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/manthan291999/PredictML-Studio">PredictML Studio</a> — explainable AutoML</h3>
-      <p>End-to-end ML platform for tabular data: automated model selection, global and local explainability, and GPT-4 written narratives of what the model learned.</p>
-      <ul>
-        <li><b>SHAP</b> and <b>LIME</b> explanations, per prediction and per model</li>
-        <li>FastAPI + scikit-learn backend, React + Vite frontend</li>
-      </ul>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-      <img src="https://img.shields.io/badge/SHAP_·_LIME-6e40c9?style=flat-square">
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏭 Sensor anomaly detection <sub>(in production)</sub></h3>
-      <p>ETL pipelines and deep learning models monitoring equipment efficiency on <b>live industrial sensor streams</b>.</p>
-      <ul>
-        <li>From raw, noisy sensor data to reliable features</li>
-        <li>Models that flag drops in efficiency before they become downtime</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-      <img src="https://img.shields.io/badge/ETL-0e8a16?style=flat-square">
-      <img src="https://img.shields.io/badge/Time_series-b60205?style=flat-square">
-    </td>
-  </tr>
-</table>
+<sub>Recommender systems · Graph neural networks</sub>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/predictml-features.svg">
+  <img src="./assets/predictml-features.svg" width="84" align="right" alt="">
+</picture>
 
-## 🛠 Toolbox
+### [PredictML Studio](https://github.com/manthan-works/PredictML-Studio)
 
-<table>
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,rust,ts,kotlin,postgres,sqlite" height="40"></td>
-  </tr>
-  <tr>
-    <td align="right"><b>ML & data</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=pytorch,sklearn" height="40">
-      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white">
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>LLMs & agents</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge">
-      <img src="https://img.shields.io/badge/AssemblyAI-2545D3?style=for-the-badge">
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Apps & APIs</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,react,tauri,nodejs,vite" height="40"></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Infra & workflow</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,git,github,linux" height="40">
-      <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
-      <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white">
-    </td>
-  </tr>
-</table>
+Upload a table, compare models, and inspect the features that shaped an individual prediction. SHAP and LIME make those explanations available alongside the results.
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+<sub>Python · scikit-learn · FastAPI · React</sub>
 
-## 📊 GitHub stats
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/voice-forecast.svg">
+  <img src="./assets/voice-forecast.svg" width="84" align="right" alt="">
+</picture>
 
-<p align="center">
-  <img src="./assets/github-stats.svg" alt="GitHub activity: contributions in the last year, repositories, active days, languages, contribution heatmap and language breakdown" width="100%">
-</p>
+### [Longitudinal voice forecasting](https://github.com/manthan-works/longitudinal-voice-forecasting)
 
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+Can ten seconds of speech tell us how someone’s pitch will change in five years? On 28 held-out speakers, the acoustic baseline and a model with WavLM embeddings gave nearly the same average error (2.96 and 2.97 semitones).
 
-## 🤝 Let's connect
+<sub>Speech research · WavLM · Forecast evaluation</sub>
 
-<p align="center">
-  <b>Happy to talk recommender systems, applied LLM work, or anything involving messy real-world data.</b><br>
-  <sub>⭐ If something here helps you, a star goes a long way.</sub>
-</p>
+## What I’m exploring
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7ee787,50:79c0ff,100:d2a8ff&height=120&section=footer" width="100%">
+I’m interested in how recommenders handle a new user’s first few interactions and how much processing a live copilot can do before the conversation moves on. If you’re working on either problem, I’d enjoy comparing notes. [Get in touch](mailto:manthanmittal93@gmail.com).

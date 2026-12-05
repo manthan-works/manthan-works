@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="100" viewBox="0 0 144 100" role="img" aria-labelledby="title desc">
+  <title id="title">Roxi</title>
+  <desc id="desc">Two voices illustrated as a moving waveform.</desc>
+  <style>
+    .bar { transform-box: fill-box; transform-origin: center;  }
+  </style>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#759392" opacity=".49"/></pattern>
+  </defs>
+  <rect width="144" height="100" rx="10" fill="#101f23"/>
+  <rect x="5" y="5" width="134" height="90" rx="6" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-width="2.8">
+    <path class="bar" d="M16.0 45.0v10.1" stroke="#82dfc4"/>
+    <path class="bar" d="M20.3 40.4v19.3" stroke="#82dfc4"/>
+    <path class="bar" d="M24.6 39.4v21.3" stroke="#82dfc4"/>
+    <path class="bar" d="M28.9 37.6v24.8" stroke="#82dfc4"/>
+    <path class="bar" d="M33.2 32.8v34.4" stroke="#82dfc4"/>
+    <path class="bar" d="M37.5 38.5v23.1" stroke="#82dfc4"/>
+    <path class="bar" d="M41.8 27.6v44.7" stroke="#82dfc4"/>
+    <path class="bar" d="M46.1 42.4v15.3" stroke="#82dfc4"/>
+    <path class="bar" d="M50.4 25.7v48.5" stroke="#82dfc4"/>
+    <path class="bar" d="M54.7 47.5v5.1" stroke="#82dfc4"/>
+    <path class="bar" d="M59.0 27.9v44.1" stroke="#82dfc4"/>
+    <path class="bar" d="M63.3 43.3v13.4" stroke="#82dfc4"/>
+    <path class="bar" d="M67.6 33.4v33.1" stroke="#82dfc4"/>
+    <path class="bar" d="M71.9 42.0v16.0" stroke="#ff9b77"/>
+    <path class="bar" d="M76.2 40.4v19.3" stroke="#ff9b77"/>
+    <path class="bar" d="M80.5 43.9v12.1" stroke="#ff9b77"/>
+    <path class="bar" d="M84.8 41.5v16.9" stroke="#ff9b77"/>
+    <path class="bar" d="M89.1 37.5v25.0" stroke="#ff9b77"/>
+    <path class="bar" d="M93.4 40.2v19.5" stroke="#ff9b77"/>
+    <path class="bar" d="M97.7 30.9v38.1" stroke="#ff9b77"/>
+    <path class="bar" d="M102.0 42.4v15.1" stroke="#ff9b77"/>
+    <path class="bar" d="M106.3 26.5v47.1" stroke="#ff9b77"/>
+    <path class="bar" d="M110.6 47.1v5.8" stroke="#ff9b77"/>
+    <path class="bar" d="M114.9 25.7v48.5" stroke="#ff9b77"/>
+    <path class="bar" d="M119.2 42.9v14.2" stroke="#ff9b77"/>
+    <path class="bar" d="M123.5 29.0v42.1" stroke="#ff9b77"/>
+    <path class="bar" d="M127.8 39.7v20.5" stroke="#ff9b77"/>
+  </g>
+</svg>
