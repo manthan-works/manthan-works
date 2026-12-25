@@ -14,6 +14,13 @@
 
 I’m an **AI/ML engineer** with an MSc in Artificial Intelligence from the University of Essex. I build tools that make live conversations searchable. I also use sensor data to spot when industrial equipment starts losing efficiency.
 
+## Tech stack
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile/stack-compact.svg">
+  <img src="./assets/profile/stack.svg" width="100%" alt="Python, NumPy, pandas, scikit-learn, PyTorch, TensorFlow, LangChain, LangGraph, Qdrant, FastAPI, React, Rust, PostgreSQL, Git, GitHub Actions, Docker, AWS and Azure.">
+</picture>
+
 ## Speech and retrieval
 
 ### <img align="right" width="25%" src="./assets/profile/roxi.svg" alt=""> [Roxi](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot)
@@ -41,5 +48,17 @@ PredictML Studio lets you compare five model families on tabular data. You can u
 I designed a recommender for people with very little interaction history. It combines collaborative filtering and graph neural networks, then uses a language model to explain each recommendation.
 
 `Cold start` `Graph neural networks` &nbsp; [Architecture&nbsp;diagram](https://github.com/manthan-works/Recengine/blob/main/assets/recommender-architecture.svg)
+
+## GitHub activity
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile/activity-compact.svg">
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub activity over the past year, with contributions by day, active days, longest streak and public repository count.">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/manthan-works#js-contribution-activity-description"><strong>Live calendar</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/manthan-works?tab=repositories&amp;type=public"><strong>Public repositories</strong></a>
+</p>
 
 <img src="./assets/profile/horizon.svg" width="100%" alt="">
