@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 94" width="1280" height="94" aria-hidden="true">
+<defs>
+<linearGradient id="color" x2="1" y2="0"><stop offset="0" stop-color="#547bc7" stop-opacity="0"/><stop offset="0.44" stop-color="#4070b8" stop-opacity="0.44"/><stop offset="0.76" stop-color="#6588c4"/><stop offset="0.95" stop-color="#db9659"/><stop offset="1" stop-color="#f49d51" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="aurora" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb147"/><stop offset="0.76" stop-color="#ff7a42"/><stop offset="1" stop-color="#dc582d"/></linearGradient>
+<radialGradient id="haze" ><stop offset="0" stop-color="#ffad63" stop-opacity="0.9"/><stop offset="0.25" stop-color="#ffad63" stop-opacity="0.38"/><stop offset="0.6" stop-color="#ffad63" stop-opacity="0.1"/><stop offset="1" stop-color="#ffad63" stop-opacity="0"/></radialGradient>
+<path d="M-4 47H290 C386 47 390 17 470 45 S570 49 612 47" id="curve"/>
+<g id="stream" fill="none" stroke="url(#color)" stroke-width="1.6"><g class="water"><use xlink:href="#curve" transform="translate(0 70.5) scale(1 -0.5)" opacity="0.2"/><use xlink:href="#curve" transform="translate(0 51.7) scale(1 -0.1)" opacity="0.3"/><use xlink:href="#curve" transform="translate(0 32.9) scale(1 0.3)" opacity="0.4"/><use xlink:href="#curve" transform="translate(0 14.1) scale(1 0.7)" opacity="0.5"/><use xlink:href="#curve" transform="translate(0 -4.7) scale(1 1.1)" opacity="0.6"/><use xlink:href="#curve" transform="translate(0 -23.5) scale(1 1.5)" opacity="0.6"/><use xlink:href="#curve" transform="translate(0 -42.3) scale(1 1.9)" opacity="0.7"/></g><path d="M-4 47H290 C386 47 390 17 470 45 S570 49 612 47" stroke="#f39e5b" stroke-linecap="round" stroke-dasharray="1 9 33 957" opacity=".85" pathLength="1000" stroke-width="2.5" class="pass"/></g>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes pulse { 0%,100%{opacity:.52} 50%{opacity:1} }
+    @keyframes sweep { from{stroke-dashoffset:1000} to{stroke-dashoffset:0} }
+    @keyframes level { from{transform:scaleY(.6)} to{transform:scaleY(1)} }
+    @keyframes turn { from{transform:rotate(-8deg)} to{transform:rotate(8deg)} }
+    .shine { animation:pulse 6s ease-in-out infinite; }
+    .pass { animation:sweep 9s linear infinite; }
+    .water { transform-origin:0 47px; animation:level 4s ease-in-out infinite alternate; }
+    .ellipse { animation:turn 6s ease-in-out infinite alternate; }
+  }
+</style>
+<use xlink:href="#stream"/>
+<use xlink:href="#stream" transform="translate(1280 0) scale(-1 1)"/>
+<g transform="translate(640 47)">
+<circle cx="0" cy="0" r="45" fill="url(#haze)" opacity=".48" class="shine"/>
+<circle cx="0" cy="0" r="19" fill="url(#aurora)"/>
+<g class="ellipse"><ellipse rx="34" ry="8.4" transform="rotate(-19)" fill="none" stroke="#d18e56" stroke-width="1.75"/><circle cx="31" cy="-11.8" r="2.6" fill="#ffa256"/></g>
+</g>
+</svg>
