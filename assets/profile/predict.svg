@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 144" width="192" height="144" role="img" aria-label="Features pushing a prediction in opposite directions">
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".6"><stop stop-color="#0a1226"/><stop offset="1" stop-color="#132b53"/></linearGradient>
+    <linearGradient id="orange" x2=".05" y2="1"><stop stop-color="#ffe29b"/><stop offset=".5" stop-color="#ffad61"/><stop offset="1" stop-color="#fc6445"/></linearGradient>
+    <linearGradient id="blue" x2=".3" y2="1"><stop stop-color="#b0e1ff"/><stop offset="1" stop-color="#448afa"/></linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle r=".65" cx="5.5" cy="5.5" fill="#b6d6ff" opacity=".23"/></pattern>
+    <clipPath id="bounds"><rect width="192" height="144" rx="16"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .row { animation: light 5s ease-in-out infinite; }
+      @keyframes light { 0%, 40%, 100% { opacity: .8; } 20% { opacity: 1; } }
+    }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="192" height="144" fill="url(#ink)"/>
+    <rect width="192" height="144" fill="url(#dots)"/>
+    <path d="M92 15V130" stroke="#acc5e8" stroke-width="1.5"/>
+    <path class="row" fill="url(#orange)" style="animation-delay:-0s" d="M92 23h69l6 4.5 -6 4.5H92Z"/>
+    <path class="row" fill="url(#blue)" style="animation-delay:-0.6s" d="M92 38h-45l-6 4.5 6 4.5H92Z"/>
+    <path class="row" fill="url(#orange)" style="animation-delay:-1.2s" d="M92 53h35l6 4.5 -6 4.5H92Z"/>
+    <path class="row" fill="url(#blue)" style="animation-delay:-1.7s" d="M92 68h-59l-6 4.5 6 4.5H92Z"/>
+    <path class="row" fill="url(#orange)" style="animation-delay:-2.3s" d="M92 83h48l6 4.5 -6 4.5H92Z"/>
+    <path class="row" fill="url(#blue)" style="animation-delay:-2.9s" d="M92 98h-24l-6 4.5 6 4.5H92Z"/>
+    <path class="row" fill="url(#orange)" style="animation-delay:-3.5s" d="M92 113h22l6 4.5 -6 4.5H92Z"/>
+  </g>
+</svg>

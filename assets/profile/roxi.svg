@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 144" width="192" height="144" role="img" aria-label="A speech waveform">
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".6"><stop stop-color="#0a1226"/><stop offset="1" stop-color="#132b53"/></linearGradient>
+    <linearGradient id="orange" x2=".05" y2="1"><stop stop-color="#ffe29b"/><stop offset=".5" stop-color="#ffad61"/><stop offset="1" stop-color="#fc6445"/></linearGradient>
+    <linearGradient id="blue" x2=".3" y2="1"><stop stop-color="#b0e1ff"/><stop offset="1" stop-color="#448afa"/></linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle r=".65" cx="5.5" cy="5.5" fill="#b6d6ff" opacity=".23"/></pattern>
+    <clipPath id="bounds"><rect width="192" height="144" rx="16"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      path { transform-box: fill-box; transform-origin: center; animation: level 2.8s ease-in-out infinite; }
+      @keyframes level { 0%, 100% { transform: scaleY(.86); } 45% { transform: scaleY(1.04); } }
+    }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="192" height="144" fill="url(#ink)"/>
+    <rect width="192" height="144" fill="url(#dots)"/>
+    <circle cx="114" cy="61" r="37" fill="url(#orange)"/>
+    <g fill="none" stroke="#0d1933" stroke-width="5.8" stroke-linecap="round">
+    <path d="M6 75V79" style="animation-delay:-0s"/>
+    <path d="M12 75V79" style="animation-delay:-1.4s"/>
+    <path d="M18 74.5V79.5" style="animation-delay:-2.8s"/>
+    <path d="M24 72.1V81.9" style="animation-delay:-1.2s"/>
+    <path d="M30 66V88" style="animation-delay:-2.6s"/>
+    <path d="M36 60.5V93.5" style="animation-delay:-1s"/>
+    <path d="M42 63.6V90.4" style="animation-delay:-2.4s"/>
+    <path d="M48 69.3V84.7" style="animation-delay:-0.8s"/>
+    <path d="M54 67.4V86.6" style="animation-delay:-2.2s"/>
+    <path d="M60 57.5V96.5" style="animation-delay:-0.6s"/>
+    <path d="M66 46.2V107.8" style="animation-delay:-2s"/>
+    <path d="M72 42V112" style="animation-delay:-0.4s"/>
+    <path d="M78 47.4V106.6" style="animation-delay:-1.8s"/>
+    <path d="M84 56.9V97.1" style="animation-delay:-0.2s"/>
+    <path d="M90 55.5V98.5" style="animation-delay:-1.6s"/>
+    <path d="M96 46.6V107.4" style="animation-delay:-0s"/>
+    <path d="M102 59V95" style="animation-delay:-1.4s"/>
+    <path d="M108 65.9V88.1" style="animation-delay:-2.8s"/>
+    <path d="M114 56.6V97.4" style="animation-delay:-1.2s"/>
+    <path d="M120 47.6V106.4" style="animation-delay:-2.6s"/>
+    <path d="M126 49.4V104.6" style="animation-delay:-1s"/>
+    <path d="M132 59.3V94.7" style="animation-delay:-2.4s"/>
+    <path d="M138 67.9V86.1" style="animation-delay:-0.8s"/>
+    <path d="M144 69.3V84.7" style="animation-delay:-2.2s"/>
+    <path d="M150 64.9V89.1" style="animation-delay:-0.6s"/>
+    <path d="M156 62V92" style="animation-delay:-2s"/>
+    <path d="M162 65.4V88.6" style="animation-delay:-0.4s"/>
+    <path d="M168 71V83" style="animation-delay:-1.8s"/>
+    <path d="M174 74V80" style="animation-delay:-0.2s"/>
+    <path d="M180 74.8V79.2" style="animation-delay:-1.6s"/>
+    <path d="M186 75V79" style="animation-delay:-0s"/>
+    </g>
+    <g fill="none" stroke="#88c7ff" stroke-width="3.6" stroke-linecap="round">
+    <path d="M6 75V79" style="animation-delay:-0s"/>
+    <path d="M12 75V79" style="animation-delay:-1.4s"/>
+    <path d="M18 74.5V79.5" style="animation-delay:-2.8s"/>
+    <path d="M24 72.1V81.9" style="animation-delay:-1.2s"/>
+    <path d="M30 66V88" style="animation-delay:-2.6s"/>
+    <path d="M36 60.5V93.5" style="animation-delay:-1s"/>
+    <path d="M42 63.6V90.4" style="animation-delay:-2.4s"/>
+    <path d="M48 69.3V84.7" style="animation-delay:-0.8s"/>
+    <path d="M54 67.4V86.6" style="animation-delay:-2.2s"/>
+    <path d="M60 57.5V96.5" style="animation-delay:-0.6s"/>
+    <path d="M66 46.2V107.8" style="animation-delay:-2s"/>
+    <path d="M72 42V112" style="animation-delay:-0.4s"/>
+    <path d="M78 47.4V106.6" style="animation-delay:-1.8s"/>
+    <path d="M84 56.9V97.1" style="animation-delay:-0.2s"/>
+    <path d="M90 55.5V98.5" style="animation-delay:-1.6s"/>
+    <path d="M96 46.6V107.4" style="animation-delay:-0s"/>
+    <path d="M102 59V95" style="animation-delay:-1.4s"/>
+    <path d="M108 65.9V88.1" style="animation-delay:-2.8s"/>
+    <path d="M114 56.6V97.4" style="animation-delay:-1.2s"/>
+    <path d="M120 47.6V106.4" style="animation-delay:-2.6s"/>
+    <path d="M126 49.4V104.6" style="animation-delay:-1s"/>
+    <path d="M132 59.3V94.7" style="animation-delay:-2.4s"/>
+    <path d="M138 67.9V86.1" style="animation-delay:-0.8s"/>
+    <path d="M144 69.3V84.7" style="animation-delay:-2.2s"/>
+    <path d="M150 64.9V89.1" style="animation-delay:-0.6s"/>
+    <path d="M156 62V92" style="animation-delay:-2s"/>
+    <path d="M162 65.4V88.6" style="animation-delay:-0.4s"/>
+    <path d="M168 71V83" style="animation-delay:-1.8s"/>
+    <path d="M174 74V80" style="animation-delay:-0.2s"/>
+    <path d="M180 74.8V79.2" style="animation-delay:-1.6s"/>
+    <path d="M186 75V79" style="animation-delay:-0s"/>
+    </g>
+  </g>
+</svg>

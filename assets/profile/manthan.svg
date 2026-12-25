@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-labelledby="name description">
+  <title id="name">Manthan Mittal · AI/ML Engineer</title>
+  <desc id="description">An orange sun rises behind contours drawn like overlapping speech signals.</desc>
+  <defs>
+    <clipPath id="edges"><rect width="1200" height="332" rx="20"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#090f20"/><stop offset=".44" stop-color="#0c152c"/><stop offset="1" stop-color="#112952"/>
+    </linearGradient>
+    <radialGradient id="air">
+      <stop stop-color="#ff8a50" stop-opacity=".69"/><stop offset=".31" stop-color="#fa6652" stop-opacity=".37"/><stop offset=".65" stop-color="#7e56af" stop-opacity=".21"/><stop offset="1" stop-color="#16316c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1=".1" y1="0" x2=".25" y2="1">
+      <stop stop-color="#ffe49d"/><stop offset=".32" stop-color="#ffb95c"/><stop offset=".7" stop-color="#ff7047"/><stop offset="1" stop-color="#ef4259"/>
+    </linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="540" y1="0" x2="1260" y2="0">
+      <stop stop-color="#397ce1"/><stop offset=".27" stop-color="#6eb9ff"/><stop offset=".52" stop-color="#a3dbff"/><stop offset=".71" stop-color="#f1d6d4"/><stop offset="1" stop-color="#77c4ff"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#080f20"/><stop offset=".62" stop-color="#0b1428" stop-opacity=".98"/><stop offset="1" stop-color="#0b1428" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0 -6 Q.6 -.6 5 0 Q.6 .6 0 6 Q-.6 .6 -5 0 Q-.6 -.6 0 -6Z"/>
+    <pattern id="grain" width="127" height="117" patternUnits="userSpaceOnUse">
+      <path d="M7 35h.1M104 73h.1M122 35h.1M14 7h.1M109 66h.1M44 111h.1M112 48h.1M110 13h.1M32 38h.1M26 24h.1M121 101h.1M116 31h.1M32 84h.1M21 8h.1M0 23h.1M106 83h.1M14 51h.1M109 109h.1M70 36h.1M13 15h.1M111 75h.1M10 111h.1M122 34h.1M20 114h.1M76 26h.1M21 112h.1M16 68h.1M70 57h.1M9 46h.1M56 20h.1M95 54h.1M29 71h.1M10 64h.1M90 88h.1M21 98h.1M92 72h.1M42 55h.1M107 12h.1M96 43h.1M76 76h.1M105 101h.1M47 1h.1M110 96h.1M98 3h.1M111 15h.1M25 76h.1M46 102h.1M4 37h.1M78 64h.1M46 41h.1M87 12h.1M71 36h.1M21 81h.1M103 18h.1M63 43h.1M68 88h.1M33 24h.1M41 27h.1M113 54h.1M98 107h.1M66 100h.1M52 13h.1M20 9h.1M59 108h.1M28 112h.1M44 81h.1M17 15h.1M121 115h.1M85 2h.1M28 8h.1M6 41h.1M72 41h.1M15 92h.1M8 23h.1M4 21h.1M70 17h.1M35 67h.1M5 43h.1M10 3h.1M4 113h.1M41 99h.1M89 52h.1M87 91h.1M3 40h.1M70 28h.1M37 0h.1M120 81h.1M72 110h.1M65 87h.1M17 21h.1M36 61h.1M109 75h.1M99 42h.1M9 49h.1M89 3h.1M60 51h.1M29 104h.1M123 116h.1M81 87h.1M84 6h.1M115 26h.1M33 38h.1M41 11h.1M86 57h.1M57 91h.1M75 18h.1M98 97h.1M26 37h.1M9 44h.1M65 58h.1M33 81h.1M103 91h.1M16 38h.1M29 48h.1M57 62h.1M64 86h.1M26 108h.1M50 70h.1M126 71h.1M37 50h.1M102 19h.1M2 93h.1M98 32h.1M111 117h.1M73 100h.1M48 117h.1M79 114h.1M43 103h.1M14 113h.1M7 55h.1M89 57h.1M124 113h.1M42 42h.1M123 68h.1M49 67h.1M10 73h.1M48 89h.1M63 58h.1M87 103h.1M115 58h.1M14 14h.1M89 66h.1M36 17h.1M76 11h.1M20 26h.1M71 78h.1M17 92h.1M31 31h.1M69 75h.1M34 31h.1M73 82h.1M125 48h.1M106 0h.1M82 38h.1M8 55h.1M16 65h.1M112 65h.1M68 0h.1M51 97h.1M52 27h.1M17 6h.1M44 21h.1M77 51h.1M34 12h.1M63 111h.1M78 95h.1M37 1h.1M24 64h.1M93 106h.1M73 10h.1M76 85h.1M13 104h.1M62 75h.1M119 41h.1M97 110h.1M108 62h.1M101 3h.1M71 106h.1M17 30h.1M96 109h.1M29 63h.1M40 71h.1M111 98h.1M22 34h.1M69 8h.1M119 31h.1" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.3" opacity=".09"/>
+    </pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sparkle { animation: shimmer 5s ease-in-out infinite alternate; }
+      .trace { animation: sweep 17s linear infinite; }
+      .flare { animation: shimmer 8s ease-in-out infinite alternate; }
+      @keyframes shimmer { from { opacity: .42; } to { opacity: .98; } }
+      @keyframes sweep { to { stroke-dashoffset: -1024; } }
+    }
+  </style>
+  <g clip-path="url(#edges)">
+    <rect width="1200" height="332" fill="url(#sky)"/>
+    <ellipse cx="973" cy="194" rx="435" ry="335" fill="url(#air)" opacity=".91"/>
+    <ellipse class="flare" cx="973" cy="180" rx="217" ry="210" fill="url(#air)" opacity=".7"/>
+    <g fill="#e0ebff">
+      <path fill="none" stroke="#dfebff" stroke-linecap="round" opacity=".7" stroke-width="1.75" d="M695 23h.2M726 27h.2M1152 180h.2M1189 162h.2M1077 146h.2M781 140h.2M1081 50h.2M1098 84h.2M1121 176h.2M725 22h.2M726 148h.2M1029 45h.2M816 170h.2M1002 59h.2M962 127h.2M1127 12h.2M973 192h.2M894 182h.2M947 5h.2M1074 172h.2M946 166h.2M792 184h.2M1012 92h.2M811 12h.2M682 169h.2M1070 195h.2M723 4h.2M714 91h.2M803 21h.2M996 144h.2M695 80h.2M665 72h.2M720 92h.2M1113 161h.2M729 128h.2M879 27h.2M1073 30h.2M1074 161h.2M1120 185h.2M1043 154h.2M776 90h.2M950 170h.2M868 159h.2M639 59h.2M673 173h.2M854 36h.2M777 130h.2M1027 153h.2M653 107h.2M1177 66h.2"/>
+      <use xlink:href="#star" transform="translate(729 77) scale(0.85)" class="sparkle" style="animation-delay:-0s"/>
+      <use xlink:href="#star" transform="translate(1147 38) scale(0.65)" class="sparkle" style="animation-delay:-1.5s"/>
+      <use xlink:href="#star" transform="translate(823 37) scale(0.45)" class="sparkle" style="animation-delay:-3s"/>
+      <use xlink:href="#star" transform="translate(783 149) scale(0.45)" class="sparkle" style="animation-delay:-4.5s"/>
+      <use xlink:href="#star" transform="translate(1080 85) scale(0.5)" class="sparkle" style="animation-delay:-6s"/>
+      <use xlink:href="#star" transform="translate(680 43) scale(0.4)" class="sparkle" style="animation-delay:-7.5s"/>
+    </g>
+    <circle cx="973" cy="151" r="101" fill="url(#sun)"/>
+    
+    <g id="dawn">
+      <path d="M476 335 C620 330 680 246 758 218 S830 148 876 160 S953 205 1008 177 S1099 110 1166 100 L1280 87 V650 H476Z" fill="#303366"/>
+      <g fill="none" stroke="#f4a692" stroke-width="1.42">
+        <path id="dawn-edge" d="M476 335 C620 330 680 246 758 218 S830 148 876 160 S953 205 1008 177 S1099 110 1166 100 L1280 87"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.98 0 9.3)" opacity="0.36"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.96 0 18.52)" opacity="0.34"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.94 0 27.64)" opacity="0.33"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.92 0 36.67)" opacity="0.31"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.9 0 45.61)" opacity="0.29"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.88 0 54.47)" opacity="0.28"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.86 0 63.24)" opacity="0.27"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.84 0 71.94)" opacity="0.25"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.82 0 80.55)" opacity="0.24"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.8 0 89.09)" opacity="0.23"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.79 0 97.55)" opacity="0.22"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.77 0 105.93)" opacity="0.21"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.75 0 114.24)" opacity="0.2"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.74 0 122.48)" opacity="0.19"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.72 0 130.65)" opacity="0.18"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.7 0 138.75)" opacity="0.17"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.69 0 146.78)" opacity="0.16"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.67 0 154.75)" opacity="0.15"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.66 0 162.65)" opacity="0.14"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.65 0 170.5)" opacity="0.14"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.63 0 178.28)" opacity="0.13"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.62 0 185.99)" opacity="0.12"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.6 0 193.66)" opacity="0.12"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.59 0 201.26)" opacity="0.11"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.58 0 208.8)" opacity="0.11"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.57 0 216.3)" opacity="0.1"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.55 0 223.73)" opacity="0.1"/>
+        <use xlink:href="#dawn-edge" transform="matrix(1 0 0 0.54 0 231.12)" opacity="0.09"/>
+      </g>
+    </g>
+    <g id="far">
+      <path d="M476 345 C626 326 733 210 772 201 S856 155 904 177 C980 208 1023 196 1064 162 S1161 102 1270 171 V650 H476Z" fill="#1a336f"/>
+      <g fill="none" stroke="#ffcb98" stroke-width="1.42">
+        <path id="far-edge" d="M476 345 C626 326 733 210 772 201 S856 155 904 177 C980 208 1023 196 1064 162 S1161 102 1270 171"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.97 -0.5 10.04)" opacity="0.46"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.94 -1 19.9)" opacity="0.43"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.91 -1.5 29.59)" opacity="0.41"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.88 -2 39.11)" opacity="0.39"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.85 -2.5 48.47)" opacity="0.37"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.82 -3 57.67)" opacity="0.35"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.8 -3.5 66.72)" opacity="0.34"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.77 -4 75.62)" opacity="0.32"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.75 -4.5 84.38)" opacity="0.3"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.72 -5 93)" opacity="0.29"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.7 -5.5 101.49)" opacity="0.27"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.68 -6 109.85)" opacity="0.26"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.66 -6.5 118.08)" opacity="0.25"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.64 -7 126.19)" opacity="0.24"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.62 -7.5 134.18)" opacity="0.22"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.6 -8 142.06)" opacity="0.21"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.58 -8.5 149.83)" opacity="0.2"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.56 -9 157.49)" opacity="0.19"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.54 -9.5 165.05)" opacity="0.18"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.53 -10 172.51)" opacity="0.17"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.51 -10.5 179.87)" opacity="0.16"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.49 -11 187.14)" opacity="0.16"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.48 -11.5 194.32)" opacity="0.15"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.46 -12 201.41)" opacity="0.14"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.45 -12.5 208.41)" opacity="0.13"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.43 -13 215.33)" opacity="0.13"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.42 -13.5 222.18)" opacity="0.12"/>
+        <use xlink:href="#far-edge" transform="matrix(1 0 0 0.41 -14 228.94)" opacity="0.12"/>
+      </g>
+    </g>
+    <g id="peak">
+      <path d="M476 363 C577 349 627 286 685 265 C748 242 770 146 828 143 C879 139 904 197 943 219 S1028 263 1135 242 S1210 177 1270 161 V650 H476Z" fill="#142d68"/>
+      <g fill="none" stroke="url(#light)" stroke-width="1.42">
+        <path id="peak-edge" d="M476 363 C577 349 627 286 685 265 C748 242 770 146 828 143 C879 139 904 197 943 219 S1028 263 1135 242 S1210 177 1270 161"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.98 -1.4 8.37)" opacity="0.86"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.96 -2.8 16.66)" opacity="0.81"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.94 -4.2 24.86)" opacity="0.77"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.92 -5.6 32.98)" opacity="0.73"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.9 -7 41.02)" opacity="0.7"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.88 -8.4 48.99)" opacity="0.66"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.87 -9.8 56.87)" opacity="0.63"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.85 -11.2 64.68)" opacity="0.6"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.83 -12.6 72.42)" opacity="0.57"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.81 -14 80.08)" opacity="0.54"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.8 -15.4 87.68)" opacity="0.51"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.78 -16.8 95.2)" opacity="0.49"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.76 -18.2 102.66)" opacity="0.46"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.75 -19.6 110.05)" opacity="0.44"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.73 -21 117.37)" opacity="0.42"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.72 -22.4 124.63)" opacity="0.4"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.7 -23.8 131.83)" opacity="0.38"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.69 -25.2 138.96)" opacity="0.36"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.68 -26.6 146.04)" opacity="0.34"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.66 -28 153.06)" opacity="0.32"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.65 -29.4 160.02)" opacity="0.31"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.63 -30.8 166.92)" opacity="0.29"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.62 -32.2 173.77)" opacity="0.28"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.61 -33.6 180.56)" opacity="0.26"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.6 -35 187.3)" opacity="0.25"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.58 -36.4 193.99)" opacity="0.24"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.57 -37.8 200.63)" opacity="0.23"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.56 -39.2 207.22)" opacity="0.22"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.55 -40.6 213.76)" opacity="0.21"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.54 -42 220.25)" opacity="0.19"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.53 -43.4 226.69)" opacity="0.19"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.52 -44.8 233.09)" opacity="0.18"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.51 -46.2 239.45)" opacity="0.17"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.5 -47.6 245.76)" opacity="0.16"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.49 -49 252.02)" opacity="0.15"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.48 -50.4 258.25)" opacity="0.14"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.47 -51.8 264.43)" opacity="0.14"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.46 -53.2 270.57)" opacity="0.13"/>
+        <use xlink:href="#peak-edge" transform="matrix(1 0 0 0.45 -54.6 276.67)" opacity="0.12"/>
+      </g>
+      <path d="M476 363 C577 349 627 286 685 265 C748 242 770 146 828 143 C879 139 904 197 943 219 S1028 263 1135 242 S1210 177 1270 161" class="trace" fill="none" stroke="#ffe8b7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="2 7 18 997" stroke-dashoffset="-416"/>
+    </g>
+    <g id="slope">
+      <path d="M476 380 C630 351 702 324 819 300 S973 216 1044 211 C1128 205 1145 131 1278 103 V650 H476Z" fill="#0c2453"/>
+      <g fill="none" stroke="#659bfb" stroke-width="1.42">
+        <path id="slope-edge" d="M476 380 C630 351 702 324 819 300 S973 216 1044 211 C1128 205 1145 131 1278 103"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.98 0.2 8.51)" opacity="0.87"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.96 0.4 16.95)" opacity="0.83"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.94 0.6 25.32)" opacity="0.79"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.93 0.8 33.63)" opacity="0.75"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.91 1 41.86)" opacity="0.71"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.89 1.2 50.03)" opacity="0.68"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.88 1.4 58.13)" opacity="0.64"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.86 1.6 66.17)" opacity="0.61"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.84 1.8 74.15)" opacity="0.58"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.83 2 82.07)" opacity="0.55"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.81 2.2 89.93)" opacity="0.52"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.8 2.4 97.72)" opacity="0.5"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.78 2.6 105.46)" opacity="0.47"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.77 2.8 113.15)" opacity="0.45"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.75 3 120.77)" opacity="0.43"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.74 3.2 128.35)" opacity="0.41"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.73 3.4 135.87)" opacity="0.39"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.71 3.6 143.33)" opacity="0.37"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.7 3.8 150.75)" opacity="0.35"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.69 4 158.11)" opacity="0.33"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.67 4.2 165.42)" opacity="0.32"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.66 4.4 172.69)" opacity="0.3"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.65 4.6 179.91)" opacity="0.28"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.64 4.8 187.08)" opacity="0.27"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.62 5 194.2)" opacity="0.26"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.61 5.2 201.28)" opacity="0.24"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.6 5.4 208.31)" opacity="0.23"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.59 5.6 215.31)" opacity="0.22"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.58 5.8 222.25)" opacity="0.21"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.57 6 229.16)" opacity="0.2"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.56 6.2 236.02)" opacity="0.19"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.55 6.4 242.85)" opacity="0.18"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.54 6.6 249.63)" opacity="0.17"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.53 6.8 256.38)" opacity="0.16"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.52 7 263.09)" opacity="0.15"/>
+        <use xlink:href="#slope-edge" transform="matrix(1 0 0 0.51 7.2 269.76)" opacity="0.15"/>
+      </g>
+      <path d="M476 380 C630 351 702 324 819 300 S973 216 1044 211 C1128 205 1145 131 1278 103" class="trace" fill="none" stroke="#ffe8b7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="2 7 18 997" stroke-dashoffset="-703"/>
+    </g>
+    <g id="rise">
+      <path d="M476 383 C619 369 672 203 771 225 S860 266 968 272 C1080 279 1130 232 1278 199 V650 H476Z" fill="#0b1b3c"/>
+      <g fill="none" stroke="#4d9bff" stroke-width="1.42">
+        <path id="rise-edge" d="M476 383 C619 369 672 203 771 225 S860 266 968 272 C1080 279 1130 232 1278 199"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.98 -0.9 10.34)" opacity="0.95"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.95 -1.8 20.55)" opacity="0.9"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.93 -2.7 30.65)" opacity="0.86"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.91 -3.6 40.63)" opacity="0.82"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.89 -4.5 50.5)" opacity="0.77"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.87 -5.4 60.25)" opacity="0.74"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.85 -6.3 69.9)" opacity="0.7"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.83 -7.2 79.44)" opacity="0.66"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.81 -8.1 88.88)" opacity="0.63"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.79 -9 98.21)" opacity="0.6"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.78 -9.9 107.45)" opacity="0.57"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.76 -10.8 116.59)" opacity="0.54"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.74 -11.7 125.64)" opacity="0.52"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.72 -12.6 134.59)" opacity="0.49"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.71 -13.5 143.46)" opacity="0.47"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.69 -14.4 152.23)" opacity="0.44"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.68 -15.3 160.92)" opacity="0.42"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.66 -16.2 169.53)" opacity="0.4"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.65 -17.1 178.05)" opacity="0.38"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.63 -18 186.49)" opacity="0.36"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.62 -18.9 194.86)" opacity="0.34"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.6 -19.8 203.15)" opacity="0.33"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.59 -20.7 211.36)" opacity="0.31"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.57 -21.6 219.5)" opacity="0.29"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.56 -22.5 227.57)" opacity="0.28"/>
+        <use xlink:href="#rise-edge" transform="matrix(1 0 0 0.55 -23.4 235.56)" opacity="0.27"/>
+      </g>
+      <path d="M476 383 C619 369 672 203 771 225 S860 266 968 272 C1080 279 1130 232 1278 199" class="trace" fill="none" stroke="#ffe8b7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="2 7 18 997" stroke-dashoffset="-228"/>
+    </g>
+    <g id="near">
+      <path d="M473 387 C652 396 691 321 826 315 C953 310 985 337 1083 285 S1196 253 1275 256 V650 H476Z" fill="#081630"/>
+      <g fill="none" stroke="#3474d7" stroke-width="1.42">
+        <path id="near-edge" d="M473 387 C652 396 691 321 826 315 C953 310 985 337 1083 285 S1196 253 1275 256"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.98 0.7 9.56)" opacity="0.83"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.97 1.4 19.05)" opacity="0.79"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.95 2.1 28.48)" opacity="0.75"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.94 2.8 37.85)" opacity="0.71"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.92 3.5 47.16)" opacity="0.67"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.91 4.2 56.41)" opacity="0.64"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.89 4.9 65.6)" opacity="0.61"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.88 5.6 74.74)" opacity="0.58"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.86 6.3 83.82)" opacity="0.55"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.85 7 92.84)" opacity="0.52"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.83 7.7 101.81)" opacity="0.5"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.82 8.4 110.73)" opacity="0.47"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.81 9.1 119.59)" opacity="0.45"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.79 9.8 128.4)" opacity="0.43"/>
+        <use xlink:href="#near-edge" transform="matrix(1 0 0 0.78 10.5 137.16)" opacity="0.4"/>
+      </g>
+    </g>
+    <rect x="0" y="0" width="802" height="332" fill="url(#haze)"/>
+    <rect width="1200" height="332" fill="url(#grain)" opacity=".65"/>
+    <g transform="translate(59 55)" fill="none" stroke="#ffad66" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1 34 13 1 26 31 39 1 51 34"/>
+    </g>
+    <!-- Name and role are outlined for consistent lettering in SVG image viewers. -->
+    <g fill="#f7f9ff" transform="translate(53 195)" aria-label="Manthan Mittal">
+      <path d="M5.7 0V-60.9H27.1L37.6 -7.8H39.1L49.7 -60.9H71V0H59.9V-52.5H58.3L47.8 0H28.9L18.4 -52.5H16.9V0ZM92.1 1.2Q87.5 1.2 83.9 -0.4Q80.2 -2 78.1 -5.1Q75.9 -8.2 75.9 -12.6Q75.9 -17.1 78.1 -20.1Q80.2 -23.1 84 -24.6Q87.8 -26.1 92.6 -26.1H104.5V-28.5Q104.5 -31.6 102.6 -33.5Q100.6 -35.5 96.5 -35.5Q92.4 -35.5 90.4 -33.6Q88.4 -31.8 87.8 -28.8L77.7 -32.2Q78.7 -35.5 81 -38.2Q83.3 -41 87.2 -42.7Q91.1 -44.4 96.6 -44.4Q105.2 -44.4 110.1 -40.1Q115.1 -35.8 115.1 -27.8V-11.7Q115.1 -9 117.5 -9H121V0H113.7Q110.5 0 108.4 -1.6Q106.3 -3.1 106.3 -5.7V-5.8H104.7Q104.3 -4.8 103.1 -3.1Q101.9 -1.4 99.3 -0.1Q96.6 1.2 92.1 1.2ZM94 -7.7Q98.6 -7.7 101.6 -10.2Q104.5 -12.8 104.5 -17.1V-17.9H93.4Q90.4 -17.9 88.6 -16.6Q86.9 -15.3 86.9 -13Q86.9 -10.6 88.7 -9.1Q90.6 -7.7 94 -7.7ZM124.9 0V-43.2H135.7V-37.5H137.3Q138.3 -39.8 141.2 -41.8Q144 -43.8 149.9 -43.8Q154.9 -43.8 158.7 -41.5Q162.5 -39.2 164.6 -35.2Q166.7 -31.1 166.7 -25.8V0H155.7V-24.9Q155.7 -29.8 153.3 -32.2Q150.9 -34.6 146.5 -34.6Q141.4 -34.6 138.7 -31.3Q135.9 -27.9 135.9 -21.9V0ZM190.9 0Q186.7 0 184 -2.7Q181.4 -5.3 181.4 -9.7V-34.1H170.6V-43.2H181.4V-56.5H192.3V-43.2H204.2V-34.1H192.3V-11.7Q192.3 -9 194.8 -9H203.1V0ZM210 0V-60.9H220.9V-37.8H222.5Q223.2 -39.2 224.7 -40.6Q226.2 -42 228.6 -42.9Q231.1 -43.8 234.9 -43.8Q240 -43.8 243.8 -41.5Q247.6 -39.2 249.6 -35.2Q251.7 -31.1 251.7 -25.8V0H240.8V-24.9Q240.8 -29.8 238.4 -32.2Q236 -34.6 231.5 -34.6Q226.5 -34.6 223.7 -31.3Q220.9 -27.9 220.9 -21.9V0ZM272.9 1.2Q268.3 1.2 264.6 -0.4Q260.9 -2 258.8 -5.1Q256.7 -8.2 256.7 -12.6Q256.7 -17.1 258.8 -20.1Q260.9 -23.1 264.7 -24.6Q268.5 -26.1 273.4 -26.1H285.2V-28.5Q285.2 -31.6 283.3 -33.5Q281.4 -35.5 277.2 -35.5Q273.1 -35.5 271.1 -33.6Q269.1 -31.8 268.5 -28.8L258.4 -32.2Q259.5 -35.5 261.8 -38.2Q264.1 -41 267.9 -42.7Q271.8 -44.4 277.4 -44.4Q285.9 -44.4 290.9 -40.1Q295.8 -35.8 295.8 -27.8V-11.7Q295.8 -9 298.3 -9H301.7V0H294.4Q291.2 0 289.1 -1.6Q287 -3.1 287 -5.7V-5.8H285.4Q285 -4.8 283.8 -3.1Q282.6 -1.4 280 -0.1Q277.4 1.2 272.9 1.2ZM274.8 -7.7Q279.4 -7.7 282.3 -10.2Q285.2 -12.8 285.2 -17.1V-17.9H274.2Q271.1 -17.9 269.4 -16.6Q267.6 -15.3 267.6 -13Q267.6 -10.6 269.5 -9.1Q271.3 -7.7 274.8 -7.7ZM305.7 0V-43.2H316.4V-37.5H318Q319 -39.8 321.9 -41.8Q324.8 -43.8 330.6 -43.8Q335.7 -43.8 339.5 -41.5Q343.2 -39.2 345.3 -35.2Q347.4 -31.1 347.4 -25.8V0H336.4V-24.9Q336.4 -29.8 334.1 -32.2Q331.7 -34.6 327.2 -34.6Q322.2 -34.6 319.4 -31.3Q316.6 -27.9 316.6 -21.9V0ZM372.8 0V-60.9H394.1L404.6 -7.8H406.2L416.7 -60.9H438V0H426.9V-52.5H425.3L414.9 0H395.9L385.5 -52.5H383.9V0ZM445.8 0V-43.2H456.7V0ZM451.3 -48.2Q448.3 -48.2 446.3 -50.1Q444.2 -52 444.2 -55.2Q444.2 -58.3 446.3 -60.2Q448.3 -62.1 451.3 -62.1Q454.3 -62.1 456.3 -60.2Q458.3 -58.3 458.3 -55.2Q458.3 -52 456.3 -50.1Q454.3 -48.2 451.3 -48.2ZM481.3 0Q477.1 0 474.4 -2.7Q471.8 -5.3 471.8 -9.7V-34.1H461V-43.2H471.8V-56.5H482.7V-43.2H494.6V-34.1H482.7V-11.7Q482.7 -9 485.2 -9H493.5V0ZM516.9 0Q512.7 0 510 -2.7Q507.3 -5.3 507.3 -9.7V-34.1H496.6V-43.2H507.3V-56.5H518.3V-43.2H530.1V-34.1H518.3V-11.7Q518.3 -9 520.7 -9H529.1V0ZM549.4 1.2Q544.7 1.2 541.1 -0.4Q537.4 -2 535.3 -5.1Q533.2 -8.2 533.2 -12.6Q533.2 -17.1 535.3 -20.1Q537.4 -23.1 541.2 -24.6Q545 -26.1 549.9 -26.1H561.7V-28.5Q561.7 -31.6 559.8 -33.5Q557.9 -35.5 553.7 -35.5Q549.6 -35.5 547.6 -33.6Q545.6 -31.8 545 -28.8L534.9 -32.2Q536 -35.5 538.3 -38.2Q540.6 -41 544.4 -42.7Q548.3 -44.4 553.9 -44.4Q562.4 -44.4 567.4 -40.1Q572.3 -35.8 572.3 -27.8V-11.7Q572.3 -9 574.8 -9H578.2V0H570.9Q567.7 0 565.6 -1.6Q563.5 -3.1 563.5 -5.7V-5.8H561.9Q561.5 -4.8 560.3 -3.1Q559.1 -1.4 556.5 -0.1Q553.9 1.2 549.4 1.2ZM551.3 -7.7Q555.9 -7.7 558.8 -10.2Q561.7 -12.8 561.7 -17.1V-17.9H550.7Q547.6 -17.9 545.9 -16.6Q544.1 -15.3 544.1 -13Q544.1 -10.6 546 -9.1Q547.8 -7.7 551.3 -7.7ZM582.1 0V-60.9H593.1V0Z"/>
+    </g>
+    <g fill="#bed4f6" transform="translate(57 256)" aria-label="AI/ML Engineer">
+      <path d="M1.1 0 10.7 -25.9H13.9L23.5 0H20.2L12.3 -22L4.4 0ZM5.5 -6.7 6.4 -9.2H18.1L19 -6.7ZM26.6 0V-25.9H29.8V0ZM32.9 3.5 42.1 -28.3H45.2L35.9 3.5ZM48.4 0V-25.9H52L61.2 -7.8L70.3 -25.9H74V0H70.9V-20.3L62.4 -3.6H60L51.5 -20.3V0ZM78.8 0V-25.9H81.9V-2.5H94V0ZM106.8 0V-25.9H122.8V-23.3H109.9V-14.3H121.7V-11.8H109.9V-2.6H122.8V0ZM126.8 0V-18.6H129.6L129.7 -15.4Q130.6 -17.1 132.3 -18.1Q133.9 -19.1 136 -19.1Q138.2 -19.1 139.8 -18.2Q141.4 -17.4 142.3 -15.6Q143.2 -13.8 143.2 -11.1V0H140.1V-10.8Q140.1 -13.6 138.8 -15Q137.6 -16.4 135.3 -16.4Q133.8 -16.4 132.6 -15.7Q131.3 -14.9 130.6 -13.5Q129.9 -12.1 129.9 -10V0ZM154.7 8.6Q152.2 8.6 150.2 7.9Q148.3 7.3 147.2 6Q146.1 4.6 146.1 2.7Q146.1 1.8 146.5 0.9Q146.8 -0.1 147.7 -1Q148.6 -2 150.2 -2.7L152.3 -1.4Q150.4 -0.6 149.8 0.4Q149.2 1.5 149.2 2.4Q149.2 3.6 149.9 4.4Q150.6 5.2 151.8 5.6Q153.1 6 154.7 6Q156.3 6 157.4 5.6Q158.6 5.1 159.2 4.3Q159.8 3.5 159.8 2.4Q159.8 1.1 158.9 0.2Q157.9 -0.6 155.2 -0.8Q153 -0.9 151.5 -1.2Q150.1 -1.4 149.1 -1.8Q148.1 -2.1 147.5 -2.6Q146.8 -3 146.3 -3.5V-4.4L149.9 -7.9L152.6 -7L148.9 -3.6L149.4 -4.9Q149.8 -4.6 150.2 -4.4Q150.5 -4.1 151.2 -3.9Q151.8 -3.7 152.9 -3.6Q154.1 -3.4 155.9 -3.3Q158.5 -3.1 160 -2.4Q161.5 -1.7 162.2 -0.5Q162.9 0.7 162.9 2.3Q162.9 3.9 162 5.3Q161.2 6.7 159.3 7.7Q157.5 8.6 154.7 8.6ZM154.6 -5.8Q152.3 -5.8 150.7 -6.7Q149 -7.6 148.2 -9.1Q147.3 -10.6 147.3 -12.5Q147.3 -14.3 148.2 -15.8Q149.1 -17.3 150.7 -18.2Q152.3 -19.1 154.6 -19.1Q157 -19.1 158.6 -18.2Q160.2 -17.3 161.1 -15.8Q161.9 -14.3 161.9 -12.5Q161.9 -10.6 161.1 -9.1Q160.2 -7.6 158.6 -6.7Q157 -5.8 154.6 -5.8ZM154.6 -8.4Q156.6 -8.4 157.8 -9.4Q158.9 -10.5 158.9 -12.5Q158.9 -14.4 157.8 -15.5Q156.6 -16.5 154.6 -16.5Q152.7 -16.5 151.5 -15.5Q150.3 -14.4 150.3 -12.5Q150.3 -10.5 151.5 -9.4Q152.6 -8.4 154.6 -8.4ZM157.7 -16 156.8 -18.6H164.4V-16.3ZM167.6 0V-18.6H170.7V0ZM169.1 -22.6Q168.2 -22.6 167.6 -23.2Q167 -23.8 167 -24.8Q167 -25.7 167.6 -26.3Q168.2 -26.8 169.1 -26.8Q170 -26.8 170.6 -26.3Q171.3 -25.7 171.3 -24.8Q171.3 -23.8 170.6 -23.2Q170 -22.6 169.1 -22.6ZM175.4 0V-18.6H178.3L178.4 -15.4Q179.3 -17.1 180.9 -18.1Q182.6 -19.1 184.7 -19.1Q186.9 -19.1 188.5 -18.2Q190.1 -17.4 190.9 -15.6Q191.8 -13.8 191.8 -11.1V0H188.7V-10.8Q188.7 -13.6 187.5 -15Q186.3 -16.4 184 -16.4Q182.4 -16.4 181.2 -15.7Q180 -14.9 179.3 -13.5Q178.6 -12.1 178.6 -10V0ZM204.2 0.4Q201.5 0.4 199.5 -0.8Q197.5 -2 196.4 -4.2Q195.2 -6.4 195.2 -9.3Q195.2 -12.3 196.3 -14.5Q197.5 -16.6 199.5 -17.9Q201.6 -19.1 204.2 -19.1Q207 -19.1 208.9 -17.9Q210.8 -16.6 211.8 -14.7Q212.8 -12.7 212.8 -10.3Q212.8 -10 212.8 -9.5Q212.8 -9.1 212.8 -8.6H197.5V-11H209.8Q209.7 -13.6 208.1 -15Q206.5 -16.5 204.2 -16.5Q202.6 -16.5 201.2 -15.7Q199.9 -15 199.1 -13.6Q198.2 -12.2 198.2 -10.2V-9.1Q198.2 -6.8 199.1 -5.3Q199.9 -3.7 201.3 -3Q202.6 -2.2 204.2 -2.2Q206.1 -2.2 207.4 -3.1Q208.7 -3.9 209.2 -5.4H212.3Q211.9 -3.7 210.7 -2.4Q209.6 -1.1 208 -0.3Q206.3 0.4 204.2 0.4ZM224.5 0.4Q221.9 0.4 219.8 -0.8Q217.8 -2 216.7 -4.2Q215.5 -6.4 215.5 -9.3Q215.5 -12.3 216.7 -14.5Q217.8 -16.6 219.8 -17.9Q221.9 -19.1 224.6 -19.1Q227.3 -19.1 229.2 -17.9Q231.1 -16.6 232.1 -14.7Q233.1 -12.7 233.1 -10.3Q233.1 -10 233.1 -9.5Q233.1 -9.1 233.1 -8.6H217.9V-11H230.1Q230 -13.6 228.4 -15Q226.8 -16.5 224.5 -16.5Q222.9 -16.5 221.5 -15.7Q220.2 -15 219.4 -13.6Q218.6 -12.2 218.6 -10.2V-9.1Q218.6 -6.8 219.4 -5.3Q220.2 -3.7 221.6 -3Q222.9 -2.2 224.5 -2.2Q226.4 -2.2 227.7 -3.1Q229 -3.9 229.5 -5.4H232.6Q232.2 -3.7 231.1 -2.4Q230 -1.1 228.3 -0.3Q226.7 0.4 224.5 0.4ZM236.6 0V-18.6H239.4L239.7 -15.1Q240.3 -16.4 241.3 -17.2Q242.2 -18.1 243.6 -18.6Q245 -19.1 246.8 -19.1V-15.8H245.6Q244.5 -15.8 243.4 -15.5Q242.3 -15.2 241.5 -14.5Q240.7 -13.8 240.2 -12.6Q239.7 -11.4 239.7 -9.6V0Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,60 +1,38 @@
-<h1><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/signal-portrait.svg">
-  <img src="./assets/signal-portrait.svg" width="100%" alt="Manthan Mittal · AI/ML engineer">
-</picture></h1>
+<h1><img src="./assets/profile/manthan.svg" width="100%" alt="Manthan Mittal · AI/ML Engineer"></h1>
 
-I’m Manthan, an AI/ML engineer based in Ahmedabad, India. I build tools that listen to conversations, recommend what to explore next, and explain how a model reached a prediction. I also work with industrial sensor data to spot early changes in equipment efficiency.
+<p align="center">
+  <a href="https://manthanmittal.in"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/manthanmittal29/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0005-1735-4555"><strong>ORCID</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:manthanmittal93@gmail.com"><strong>Email</strong></a>
+</p>
 
-I hold an MSc in Artificial Intelligence from the University of Essex.
+I’m an **AI/ML engineer** with an MSc in Artificial Intelligence from the University of Essex. I build tools that make live conversations searchable. I also use sensor data to spot when industrial equipment starts losing efficiency.
 
-[Portfolio](https://manthanmittal.in) · [LinkedIn](https://www.linkedin.com/in/manthanmittal) · [Email me](mailto:manthanmittal93@gmail.com)
+## Speech and retrieval
 
-## Selected work
+### <img align="right" width="17%" src="./assets/profile/roxi.svg" alt=""> [Roxi](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/roxi-audio.svg">
-  <img src="./assets/roxi-audio.svg" width="84" align="right" alt="">
-</picture>
+Roxi transcribes both sides of a call on macOS and captures action items in real time. To answer a question, it searches meeting transcripts and uploaded documents in parallel, then combines the results by rank.
 
-### [Roxi](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot)
+`Rust` `Tauri` `LangGraph` `Qdrant` &nbsp; [Architecture](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot/blob/main/docs/assets/roxi-architecture.svg) · [Retrieval code](https://github.com/manthan-works/Roxi-a-real-time-AI-meeting-copilot/tree/main/chatbot/src/application/retrieval)
 
-A macOS meeting copilot that transcribes both sides of a call and picks out action items as people speak. After the call, you can ask questions across transcripts and documents.
+### <img align="right" width="17%" src="./assets/profile/forecast.svg" alt=""> [Voice forecasting](https://github.com/manthan-works/longitudinal-voice-forecasting)
 
-<sub>Rust · Tauri · LangGraph · Qdrant</sub>
+Can ten seconds of speech predict how someone’s pitch will change over five years? On **28 held-out speakers**, my acoustic baseline had a mean absolute error of **2.960 semitones**. Adding frozen WavLM embeddings gave a similar error of **2.973 semitones**.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/recengine-graph.svg">
-  <img src="./assets/recengine-graph.svg" width="84" align="right" alt="">
-</picture>
+`Python` `WavLM` `VoxKnesset` &nbsp; [Notebook](https://github.com/manthan-works/longitudinal-voice-forecasting/blob/main/voice_forecasting.ipynb) · [Results](https://github.com/manthan-works/longitudinal-voice-forecasting/tree/main/figures/voxknesset-b1447db)
 
-### [Recengine](https://github.com/manthan-works/Recengine)
+## Prediction and recommendation
 
-My design for recommending items when interactions are sparse. It combines collaborative filtering with graph models and uses an LLM to explain the ranking.
+### <img align="right" width="17%" src="./assets/profile/predict.svg" alt=""> [PredictML Studio](https://github.com/manthan-works/PredictML-Studio)
 
-<sub>Recommender systems · Graph neural networks</sub>
+PredictML Studio lets you compare five model families on tabular data. You can use SHAP to see which features matter across the dataset and how they shaped a single prediction.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/predictml-features.svg">
-  <img src="./assets/predictml-features.svg" width="84" align="right" alt="">
-</picture>
+`scikit-learn` `FastAPI` `React` &nbsp; [Training pipeline](https://github.com/manthan-works/PredictML-Studio/blob/main/backend/app/services/training_service.py) · [SHAP implementation](https://github.com/manthan-works/PredictML-Studio/blob/main/backend/app/services/explainability_service.py)
 
-### [PredictML Studio](https://github.com/manthan-works/PredictML-Studio)
+### <img align="right" width="17%" src="./assets/profile/graph.svg" alt=""> [Recengine](https://github.com/manthan-works/Recengine)
 
-Upload a table, compare models, and inspect the features that shaped an individual prediction. SHAP and LIME make those explanations available alongside the results.
+I designed a recommender for people with very little interaction history. It combines collaborative filtering with graph neural networks, then uses a language model to explain why an item ranked highly.
 
-<sub>Python · scikit-learn · FastAPI · React</sub>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/voice-forecast.svg">
-  <img src="./assets/voice-forecast.svg" width="84" align="right" alt="">
-</picture>
-
-### [Longitudinal voice forecasting](https://github.com/manthan-works/longitudinal-voice-forecasting)
-
-Can ten seconds of speech tell us how someone’s pitch will change in five years? On 28 held-out speakers, the acoustic baseline and a model with WavLM embeddings gave nearly the same average error (2.96 and 2.97 semitones).
-
-<sub>Speech research · WavLM · Forecast evaluation</sub>
-
-## What I’m exploring
-
-I’m interested in how recommenders handle a new user’s first few interactions and how much processing a live copilot can do before the conversation moves on. If you’re working on either problem, I’d enjoy comparing notes. [Get in touch](mailto:manthanmittal93@gmail.com).
+`Cold start` `Graph neural networks` &nbsp; [Architecture diagram](https://github.com/manthan-works/Recengine/blob/main/assets/recommender-architecture.svg)
