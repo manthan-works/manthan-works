@@ -1,0 +1,44 @@
+name: Profile activity
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/stats.py
+      - .github/workflows/profile-activity.yml
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'manthan-works/manthan-works' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Render the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/stats.py "$RUNNER_TEMP/profile"
+      - name: Publish just the two SVGs on the activity branch
+        run: |
+          if [[ -n "$(git ls-remote --heads origin refs/heads/profile-activity)" ]]; then
+            git fetch --depth=1 origin refs/heads/profile-activity
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan profile-activity
+          fi
+          cp "$RUNNER_TEMP/profile/"{activity,activity-compact}.svg .
+          git add -- activity.svg activity-compact.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh the public activity calendar'
+          git push origin HEAD:refs/heads/profile-activity
